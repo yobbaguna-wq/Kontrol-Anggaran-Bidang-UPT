@@ -3,7 +3,7 @@
 Aplikasi PWA untuk kontrol anggaran, breakdown bulanan, rencana SPJ, realisasi, dan rekap tahunan.
 
 ## Berkas
-- `index.html`: aplikasi utama (v43.0.0)
+- `index.html`: aplikasi utama (v43.1.0)
 - `vendor/xlsx.bundle.js`: pustaka Excel (xlsx-js-style 1.2.0) disimpan lokal agar ekspor/impor Excel tetap berjalan offline
 - `manifest.webmanifest`: identitas PWA
 - `sw.js`: cache aplikasi dan pembaruan versi
@@ -19,7 +19,7 @@ Jangan unggah Database JSON berisi data anggaran ke repositori publik.
 
 ## Perubahan v43.0.0
 - Realisasi: posisi tabel dan kursor tidak lagi kembali ke awal setelah mengetik nominal; Enter = simpan lalu turun ke rekening berikutnya.
-- Realisasi: pilihan bulan (bawaan bulan berjalan) atau Semua bulan.
+- Realisasi tetap dijabarkan Januari–Desember dalam satu tabel (v43.1.0).
 - Tombol Excel dan Database digabung dalam menu ▾; pilihan tahun hanya yang berisi data + tahun berikutnya.
 - Teks petunjuk panjang dilipat menjadi "ⓘ Petunjuk".
 - Rekap Tahunan fokus pada tabel; ringkasan angka ada di Dashboard.
