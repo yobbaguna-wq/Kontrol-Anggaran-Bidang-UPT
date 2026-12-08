@@ -1,6 +1,6 @@
-const CACHE_NAME = 'kontrol-anggaran-v42-13-pwa';
+const CACHE_NAME = 'kontrol-anggaran-v43-0-pwa';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest',
-  './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
+  './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './vendor/xlsx.bundle.js'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
   self.skipWaiting();
