@@ -3,7 +3,7 @@
 Aplikasi PWA untuk kontrol anggaran, breakdown bulanan, rencana SPJ, realisasi, dan rekap tahunan.
 
 ## Berkas
-- `index.html`: aplikasi utama (v43.3.1)
+- `index.html`: aplikasi utama (v43.3.2)
 - `vendor/xlsx.bundle.js`: pustaka Excel (xlsx-js-style 1.2.0) disimpan lokal agar ekspor/impor Excel tetap berjalan offline
 - `manifest.webmanifest`: identitas PWA
 - `sw.js`: cache aplikasi dan pembaruan versi
